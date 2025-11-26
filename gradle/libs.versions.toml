@@ -1,0 +1,15 @@
+[versions]
+arrow = "2.2.0"
+kotlin = "2.2.20"
+
+[libraries]
+arrowCore = { module = "io.arrow-kt:arrow-core", version.ref = "arrow" }
+arrowOptics = { module = "io.arrow-kt:arrow-optics", version.ref = "arrow" }
+kotlinTest = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+
+[plugins]
+arrowOptics = { id = "io.arrow-kt.optics", version.ref = "arrow" }
+kotlinJvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+
+[bundles]
+arrow = ["arrowCore", "arrowOptics"]
